@@ -1,0 +1,23 @@
+GET http://localhost:5002/rockets
+###
+GET http://localhost:5002/rockets/4
+###
+POST http://localhost:5002/rockets
+Content-Type: application/json
+
+{
+    "name": "SaturnV",
+    "engineTypeId": 3,
+    "productionDate": "2010-10-03"
+}
+###
+POST http://localhost:5002/rockets/4
+Content-Type: application/json
+
+{
+    "name": "Falcon9",
+    "engineTypeId": 1,
+    "productionDate": "2010-10-03"
+}
+###
+DELETE http://localhost:5002/rockets/3
